@@ -1,3 +1,13 @@
+test
+schools
+hospitals
+news
+fitness
+jobs
+movies
+tv diziler
+boca juniors
+batman hava durumu
 bayern vs hertha
 coventry - ipswich
 koç holding
@@ -88,13 +98,3 @@ aston villa fc
 gümüş
 el salvador
 çağatay ulusoy
-erzurumspor - göztepe
-charles leclerc
-patlama
-jennifer lawrence
-kepez belediyesi operasyon
-öğle namazı
-avrupa birliği
-esat yontunç
-gençlerbirliği - gaziantep fk
-istanbulspor - keçiörengücü
