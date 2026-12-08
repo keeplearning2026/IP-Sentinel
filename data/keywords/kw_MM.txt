@@ -1,3 +1,6 @@
+မြန်မာ
+friendly fire
+ai
 nhk world-japan
 လက်နက်
 အမြန်လမ်း
@@ -62,7 +65,6 @@ common
 bronson reed
 မန္တလေး
 inter miami cf
-ai
 nottingham forest vs chelsea f.c. standings
 beauty pageant
 europa league
@@ -84,7 +86,6 @@ chat gpt
 min aung hlaing
 rohingya people
 miss universe 2026
-မြန်မာ
 real madrid vs psv eindhoven standings
 man city vs ssc napoli standings
 brentford f.c. vs everton f.c. standings
@@ -97,4 +98,3 @@ liverpool vs man utd
 fc barcelona vs villarreal cf standings
 barcelona
 laliga
-barcelona vs villarreal
